@@ -12,6 +12,11 @@ Ogni piccolo supporto fa un'enorme differenza: mi aiuta a mantenere vivo l'entus
 
 | Repository | Descrizione |
 |:---|:---|
+| [Centro Controllo Consumi](https://github.com/SalvatoreITA/Centro-Controllo-Consumi) | Consumi di casa divisi per voce, altri consumi e report serale. |
+| [Centro Controllo Light Pir](https://github.com/SalvatoreITA/Centro-Controllo-Light-Pir) | Accende le luci con il sensore PIR e le spegne da sole, a orario o in base al sole. |
+| [Centro Controllo Ricarica Dispositivi](https://github.com/SalvatoreITA/Centro-Controllo-Ricarica-Dispositivi) | Ricarica automatica di tablet, telefoni e dispositivi a batteria con una presa smart. |
+| [PVOutput DomHouse](https://github.com/SalvatoreITA/PVOutput-DomHouse) | Invia i dati del fotovoltaico a PVOutput.org, tutto da interfaccia. |
+| [qBittorrent DomHouse](https://github.com/SalvatoreITA/qBittorrent-DomHouse) | Integrazione qBittorrent con notifica a download completato e pulsanti per eliminare il torrent. |
 | [Centro Controllo Luci](https://github.com/SalvatoreITA/Centro-Controllo-Luci) | Accende e spegne le luci a orario o in base al sole, con notifiche push. |
 | [Centro Controllo Posta](https://github.com/SalvatoreITA/Centro-Controllo-Posta) | Ti avvisa quando arriva la posta, con foto, notifiche push, Telegram, Google e Alexa. |
 | [Centro Controllo Raccolta Differenziata](https://github.com/SalvatoreITA/Centro-Controllo-Differenziata) | Calendario della raccolta differenziata con promemoria push, Google e Alexa. |
