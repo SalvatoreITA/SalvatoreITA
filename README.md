@@ -12,11 +12,6 @@ Ogni piccolo supporto fa un'enorme differenza: mi aiuta a mantenere vivo l'entus
 
 | Repository | Descrizione |
 |:---|:---|
-| [Centro Controllo Batterie](https://github.com/SalvatoreITA/Centro-Controllo-Batterie-Card) | Monitora il livello delle batterie dei tuoi dispositivi e ricevi notifiche tempestive in caso di livello basso |
-| [DomHouse Sense](https://github.com/SalvatoreITA/DomHouse-Sense) | Rete collaborativa di monitoraggio sismico e meteo-ambientale per la community e per Home Assistant.|
-| [Centro Controllo Elettrodomestici](https://github.com/SalvatoreITA/Centro-Controllo-Elettrodomestici-Card) | Monitora lo Stato, consumi, costo e quota di energia pulita di ogni elettrdomestico, con una presa smart.|
-| [Emulated Hue Custom](https://github.com/SalvatoreITA/Emulated-Hue) | Implementazione personalizzata del componente Emulated Hue per Home Assistant, arricchita con il supporto al mapping manuale del hue_type. |
-| [Centro Controllo Dispositivi Offline](https://github.com/SalvatoreITA/Centro-Dispositivi-Offline-Card) | Custom Component per Home Assistant che ti permette di monitorare in tempo reale lo stato di connessione dei tuoi dispositivi (luci, prese, sensori, tapparelle, ecc.) |
 | [Centro Controllo Luci](https://github.com/SalvatoreITA/Centro-Controllo-Luci) | Accende e spegne le luci a orario o in base al sole, con notifiche push. |
 | [Centro Controllo Posta](https://github.com/SalvatoreITA/Centro-Controllo-Posta) | Ti avvisa quando arriva la posta, con foto, notifiche push, Telegram, Google e Alexa. |
 | [Centro Controllo Raccolta Differenziata](https://github.com/SalvatoreITA/Centro-Controllo-Differenziata) | Calendario della raccolta differenziata con promemoria push, Google e Alexa. |
@@ -25,6 +20,11 @@ Ogni piccolo supporto fa un'enorme differenza: mi aiuta a mantenere vivo l'entus
 | [Statistiche FritzBox](https://github.com/SalvatoreITA/Statistiche-FritzBox) | Velocità, portante, disconnessioni, cambi IP e notifiche del tuo FRITZ!Box. |
 | [Calendar Notify](https://github.com/SalvatoreITA/Calendar-Notify) | Annuncia gli eventi del calendario su Google, Alexa e notifiche push, con card inclusa. |
 | [Jellyfin DomHouse](https://github.com/SalvatoreITA/Jellyfin-DomHouse) | Integrazione Jellyfin con entità stabili e senza dispositivi doppi. |
+| [Centro Controllo Batterie](https://github.com/SalvatoreITA/Centro-Controllo-Batterie-Card) | Monitora il livello delle batterie dei tuoi dispositivi e ricevi notifiche tempestive in caso di livello basso |
+| [DomHouse Sense](https://github.com/SalvatoreITA/DomHouse-Sense) | Rete collaborativa di monitoraggio sismico e meteo-ambientale per la community e per Home Assistant.|
+| [Centro Controllo Elettrodomestici](https://github.com/SalvatoreITA/Centro-Controllo-Elettrodomestici-Card) | Monitora lo Stato, consumi, costo e quota di energia pulita di ogni elettrdomestico, con una presa smart.|
+| [Emulated Hue Custom](https://github.com/SalvatoreITA/Emulated-Hue) | Implementazione personalizzata del componente Emulated Hue per Home Assistant, arricchita con il supporto al mapping manuale del hue_type. |
+| [Centro Controllo Dispositivi Offline](https://github.com/SalvatoreITA/Centro-Dispositivi-Offline-Card) | Custom Component per Home Assistant che ti permette di monitorare in tempo reale lo stato di connessione dei tuoi dispositivi (luci, prese, sensori, tapparelle, ecc.) |
 | [Animated Card](https://github.com/SalvatoreITA/DomHouse-Animated-Card) | Una card animata elegante per Home Assistant che mostra Data, Ora e un carosello di sensori |
 | [Octopus Tariffe](https://github.com/SalvatoreITA/DomHouse-Octopus-Card) | Custom Card dinamica ed elegante per Home Assistant, progettata per visualizzare e confrontare le tariffe di Octopus Energy Italia compresa di Blueprint per essere notificati quando c'è un offe… |
 | [Octopus EnergyBreak](https://github.com/SalvatoreITA/DomHouse-Octopus-EnergyBreak-Card) | Una Custom Card dal design premium per monitorare in tempo reale le tue sfide Octopus Energy Break su Home Assistant. |
