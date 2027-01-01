@@ -12,6 +12,8 @@ Ogni piccolo supporto fa un'enorme differenza: mi aiuta a mantenere vivo l'entus
 
 | Repository | Descrizione |
 |:---|:---|
+| [Centro Controllo WebRadio](https://github.com/SalvatoreITA/Centro-Controllo-WebRadio) | Web radio multiroom con sveglia sugli speaker Google e Alexa. |
+| [Centro Controllo Database](https://github.com/SalvatoreITA/Centro-Controllo-Database) | Pulizia e repack automatico del database, a orario o a dimensione massima. |
 | [Centro Controllo Consumi](https://github.com/SalvatoreITA/Centro-Controllo-Consumi) | Consumi di casa divisi per voce, altri consumi e report serale. |
 | [Centro Controllo Light Pir](https://github.com/SalvatoreITA/Centro-Controllo-Light-Pir) | Accende le luci con il sensore PIR e le spegne da sole, a orario o in base al sole. |
 | [Centro Controllo Ricarica Dispositivi](https://github.com/SalvatoreITA/Centro-Controllo-Ricarica-Dispositivi) | Ricarica automatica di tablet, telefoni e dispositivi a batteria con una presa smart. |
