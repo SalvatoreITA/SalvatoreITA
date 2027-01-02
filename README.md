@@ -12,6 +12,8 @@ Ogni piccolo supporto fa un'enorme differenza: mi aiuta a mantenere vivo l'entus
 
 | Repository | Descrizione |
 |:---|:---|
+| [DomHouse Voice](https://github.com/SalvatoreITA/DomHouse-Voice) | Messaggi, annunci, messaggio orario e volume automatico sugli speaker Alexa e Google. |
+| [DomHouse Call](https://github.com/SalvatoreITA/DomHouse-Call) | Fa squillare il telefono come una vera chiamata, con video, voce e pulsanti (app Android presto disponibile). |
 | [Centro Controllo WebRadio](https://github.com/SalvatoreITA/Centro-Controllo-WebRadio) | Web radio multiroom con sveglia sugli speaker Google e Alexa. |
 | [Centro Controllo Database](https://github.com/SalvatoreITA/Centro-Controllo-Database) | Pulizia e repack automatico del database, a orario o a dimensione massima. |
 | [Centro Controllo Consumi](https://github.com/SalvatoreITA/Centro-Controllo-Consumi) | Consumi di casa divisi per voce, altri consumi e report serale. |
